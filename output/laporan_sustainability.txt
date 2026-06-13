@@ -1,0 +1,169 @@
+==========================================================
+   LAPORAN ANALISIS SUSTAINABILITY KAMPUS (PYTHON)
+==========================================================
+
+1. RINGKASAN DATA
+----------------------------------------
+   Jumlah Record    : 29200
+   Jumlah Gedung    : 20
+   Jumlah Parameter : 4
+   Parameter        : Energy, Water, CO2, Waste
+
+2. ANALISIS STATISTIK
+----------------------------------------
+
+   [Energy] (kWh)
+   Rata-rata : 164.85
+   Maksimum  : 249.98
+   Minimum   : 80.01
+
+   [Water] (L)
+   Rata-rata : 704.01
+   Maksimum  : 1199.71
+   Minimum   : 200.04
+
+   [CO2] (ppm)
+   Rata-rata : 624.41
+   Maksimum  : 899.94
+   Minimum   : 350.01
+
+   [Waste] (kg)
+   Rata-rata : 32.31
+   Maksimum  : 59.99
+   Minimum   : 5.03
+
+3. ANALISIS KAMPUS (Rata-rata Tertinggi per Parameter)
+----------------------------------------
+   Energi Tertinggi  : Gedung_O (171.59 kWh)
+   Air Tertinggi     : Gedung_O (728.51 L)
+   CO2 Tertinggi     : Gedung_E (638.60 ppm)
+   Sampah Tertinggi  : Gedung_A (34.24 kg)
+
+4. KLASIFIKASI SUSTAINABILITY RATING
+   Rumus  : (Rata-rata Gedung / Nilai Maks Parameter) x 100%
+   0-40%  = Green  |  40-70% = Warning  |  >70% = Critical
+----------------------------------------
+
+   Gedung_A:
+   Energy  : Rata= 162.77 kWh  | Score= 65.1% | [Warning]
+   Water   : Rata= 720.27 L    | Score= 60.0% | [Warning]
+   CO2     : Rata= 622.51 ppm  | Score= 69.2% | [Warning]
+   Waste   : Rata=  34.24 kg   | Score= 57.1% | [Warning]
+
+   Gedung_B:
+   Energy  : Rata= 167.15 kWh  | Score= 66.9% | [Warning]
+   Water   : Rata= 710.69 L    | Score= 59.2% | [Warning]
+   CO2     : Rata= 617.26 ppm  | Score= 68.6% | [Warning]
+   Waste   : Rata=  31.96 kg   | Score= 53.3% | [Warning]
+
+   Gedung_C:
+   Energy  : Rata= 161.97 kWh  | Score= 64.8% | [Warning]
+   Water   : Rata= 698.30 L    | Score= 58.2% | [Warning]
+   CO2     : Rata= 616.11 ppm  | Score= 68.5% | [Warning]
+   Waste   : Rata=  31.75 kg   | Score= 52.9% | [Warning]
+
+   Gedung_D:
+   Energy  : Rata= 165.00 kWh  | Score= 66.0% | [Warning]
+   Water   : Rata= 709.30 L    | Score= 59.1% | [Warning]
+   CO2     : Rata= 614.08 ppm  | Score= 68.2% | [Warning]
+   Waste   : Rata=  31.26 kg   | Score= 52.1% | [Warning]
+
+   Gedung_E:
+   Energy  : Rata= 163.25 kWh  | Score= 65.3% | [Warning]
+   Water   : Rata= 684.59 L    | Score= 57.1% | [Warning]
+   CO2     : Rata= 638.60 ppm  | Score= 71.0% | [Critical]
+   Waste   : Rata=  32.07 kg   | Score= 53.5% | [Warning]
+
+   Gedung_F:
+   Energy  : Rata= 168.64 kWh  | Score= 67.5% | [Warning]
+   Water   : Rata= 703.21 L    | Score= 58.6% | [Warning]
+   CO2     : Rata= 625.01 ppm  | Score= 69.5% | [Warning]
+   Waste   : Rata=  32.14 kg   | Score= 53.6% | [Warning]
+
+   Gedung_G:
+   Energy  : Rata= 162.00 kWh  | Score= 64.8% | [Warning]
+   Water   : Rata= 678.76 L    | Score= 56.6% | [Warning]
+   CO2     : Rata= 618.04 ppm  | Score= 68.7% | [Warning]
+   Waste   : Rata=  32.72 kg   | Score= 54.5% | [Warning]
+
+   Gedung_H:
+   Energy  : Rata= 164.02 kWh  | Score= 65.6% | [Warning]
+   Water   : Rata= 707.70 L    | Score= 59.0% | [Warning]
+   CO2     : Rata= 625.04 ppm  | Score= 69.5% | [Warning]
+   Waste   : Rata=  31.61 kg   | Score= 52.7% | [Warning]
+
+   Gedung_I:
+   Energy  : Rata= 165.67 kWh  | Score= 66.3% | [Warning]
+   Water   : Rata= 704.35 L    | Score= 58.7% | [Warning]
+   CO2     : Rata= 622.65 ppm  | Score= 69.2% | [Warning]
+   Waste   : Rata=  33.24 kg   | Score= 55.4% | [Warning]
+
+   Gedung_J:
+   Energy  : Rata= 165.11 kWh  | Score= 66.0% | [Warning]
+   Water   : Rata= 682.38 L    | Score= 56.9% | [Warning]
+   CO2     : Rata= 620.97 ppm  | Score= 69.0% | [Warning]
+   Waste   : Rata=  31.98 kg   | Score= 53.3% | [Warning]
+
+   Gedung_K:
+   Energy  : Rata= 164.58 kWh  | Score= 65.8% | [Warning]
+   Water   : Rata= 702.73 L    | Score= 58.6% | [Warning]
+   CO2     : Rata= 631.26 ppm  | Score= 70.1% | [Critical]
+   Waste   : Rata=  32.04 kg   | Score= 53.4% | [Warning]
+
+   Gedung_L:
+   Energy  : Rata= 164.64 kWh  | Score= 65.9% | [Warning]
+   Water   : Rata= 704.40 L    | Score= 58.7% | [Warning]
+   CO2     : Rata= 630.58 ppm  | Score= 70.1% | [Critical]
+   Waste   : Rata=  31.31 kg   | Score= 52.2% | [Warning]
+
+   Gedung_M:
+   Energy  : Rata= 168.35 kWh  | Score= 67.3% | [Warning]
+   Water   : Rata= 704.15 L    | Score= 58.7% | [Warning]
+   CO2     : Rata= 618.80 ppm  | Score= 68.8% | [Warning]
+   Waste   : Rata=  32.69 kg   | Score= 54.5% | [Warning]
+
+   Gedung_N:
+   Energy  : Rata= 162.78 kWh  | Score= 65.1% | [Warning]
+   Water   : Rata= 722.83 L    | Score= 60.3% | [Warning]
+   CO2     : Rata= 628.87 ppm  | Score= 69.9% | [Warning]
+   Waste   : Rata=  31.13 kg   | Score= 51.9% | [Warning]
+
+   Gedung_O:
+   Energy  : Rata= 171.59 kWh  | Score= 68.6% | [Warning]
+   Water   : Rata= 728.51 L    | Score= 60.7% | [Warning]
+   CO2     : Rata= 627.77 ppm  | Score= 69.8% | [Warning]
+   Waste   : Rata=  32.35 kg   | Score= 53.9% | [Warning]
+
+   Gedung_P:
+   Energy  : Rata= 165.44 kWh  | Score= 66.2% | [Warning]
+   Water   : Rata= 713.74 L    | Score= 59.5% | [Warning]
+   CO2     : Rata= 625.30 ppm  | Score= 69.5% | [Warning]
+   Waste   : Rata=  32.23 kg   | Score= 53.7% | [Warning]
+
+   Gedung_Q:
+   Energy  : Rata= 163.73 kWh  | Score= 65.5% | [Warning]
+   Water   : Rata= 709.30 L    | Score= 59.1% | [Warning]
+   CO2     : Rata= 624.67 ppm  | Score= 69.4% | [Warning]
+   Waste   : Rata=  32.38 kg   | Score= 54.0% | [Warning]
+
+   Gedung_R:
+   Energy  : Rata= 159.80 kWh  | Score= 63.9% | [Warning]
+   Water   : Rata= 711.27 L    | Score= 59.3% | [Warning]
+   CO2     : Rata= 630.90 ppm  | Score= 70.1% | [Critical]
+   Waste   : Rata=  33.19 kg   | Score= 55.3% | [Warning]
+
+   Gedung_S:
+   Energy  : Rata= 165.23 kWh  | Score= 66.1% | [Warning]
+   Water   : Rata= 690.48 L    | Score= 57.6% | [Warning]
+   CO2     : Rata= 626.82 ppm  | Score= 69.7% | [Warning]
+   Waste   : Rata=  33.20 kg   | Score= 55.3% | [Warning]
+
+   Gedung_T:
+   Energy  : Rata= 165.42 kWh  | Score= 66.2% | [Warning]
+   Water   : Rata= 693.28 L    | Score= 57.8% | [Warning]
+   CO2     : Rata= 623.06 ppm  | Score= 69.2% | [Warning]
+   Waste   : Rata=  32.79 kg   | Score= 54.7% | [Warning]
+
+==========================================================
+   Laporan dibuat oleh program Python
+==========================================================
